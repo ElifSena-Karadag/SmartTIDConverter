@@ -1,0 +1,16 @@
+BU ZIPTE NELER VAR?
+- Eski ses ve metin ekranları korunur
+- Kamera ekranı korunur
+- Kamera modülü artık önce gerçek PyTorch modelini arar
+- Model yoksa eski demo yorum mantığıyla çalışır
+- model_egitim klasörü eklendi
+
+ANDROID TARAFINDA MODEL NEREYE KOYULACAK?
+app/src/main/assets/tid_motion_signs.ptl
+
+EĞİTİM NASIL?
+1) model_egitim/dataset altına videoları yerleştir
+2) train_motion_sign_model.py çalıştır
+3) export_mobile_model.py çalıştır
+4) oluşan tid_motion_signs.ptl dosyasını app/src/main/assets altına kopyala
+5) Android Studio'da Sync + Rebuild yap

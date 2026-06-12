@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <!-- Yukarı hizalanmış içerik -->
+    <LinearLayout
+        android:id="@+id/voiceContainer"
+        android:layout_width="352dp"
+        android:layout_height="591dp"
+        android:layout_marginHorizontal="32dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        app:layout_constraintVertical_bias="0.36">   <!-- 🔥 İçeriği yukarı taşır -->
+
+
+        <!-- Başlık -->
+        <TextView
+            android:id="@+id/tvVoiceTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Sesli Çeviri"
+            android:textColor="#2B3557"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <!-- Açıklama -->
+        <TextView
+            android:id="@+id/tvVoiceHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:text="Başlat’a bas ve ilk cümleni söyle."
+            android:textColor="#2B3557"
+            android:textSize="16sp" />
+
+        <!-- YEŞİL BAŞLAT BUTONU -->
+        <LinearLayout
+            android:id="@+id/btnStartVoice"
+            android:layout_width="220dp"
+            android:layout_height="64dp"
+            android:layout_marginBottom="32dp"
+            android:background="@drawable/rounded_green"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="Başlat"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Duyulan cümle -->
+        <TextView
+            android:id="@+id/tvHeardText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="3"
+            android:padding="12dp"
+            android:text="🎤 Henüz bir şey söylemedin."
+            android:textColor="#2B3557"
+            android:textSize="16sp" />
+
+
+
+        <VideoView
+            android:id="@+id/videoViewVoice"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_marginTop="16dp" />
+
+     
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

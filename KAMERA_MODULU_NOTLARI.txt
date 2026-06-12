@@ -1,0 +1,19 @@
+Bu zip içinde 3. kısım olarak kamera modülü eklendi.
+
+Eklenenler:
+- app/src/main/java/com/example/sesliceviriuygulamasi/CameraRecognitionActivity.kt
+- app/src/main/java/com/example/sesliceviriuygulamasi/MotionTracker.kt
+- app/src/main/java/com/example/sesliceviriuygulamasi/SignMotionInterpreter.kt
+- app/src/main/res/layout/activity_camera_recognition.xml
+
+Güncellenenler:
+- app/src/main/java/com/example/sesliceviriuygulamasi/MainActivity.kt
+- app/src/main/res/layout/activity_main.xml
+- app/src/main/AndroidManifest.xml
+- app/build.gradle.kts
+
+Önemli not:
+Bu sürüm, mevcut proje yapısını bozmadan kamera ekranını çalışan bir prototip olarak ekler.
+Kamera tanıma kısmı şu an eğitimli gerçek bir TİD modeli yerine hareket tabanlı demo yorumlama yapar.
+Yani merhaba / evet / hayır çıktıları demo amaçlıdır.
+Gerçek TİD kelime tanıma için ayrıca landmark + eğitimli model entegrasyonu gerekir.
